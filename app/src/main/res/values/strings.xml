@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Camera</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="share_photo">Share Photo</string>
+    <string name="share_photo_chooser_title">Share photo via</string>
+    <string name="preview_placeholder_title">No photo captured yet</string>
+    <string name="preview_placeholder_subtitle">Take a photo to preview and share it</string>
+    <string name="captured_photo_description">Captured photo preview</string>
+    <string name="camera_permission_denied">Camera permission is required to take a photo.</string>
+    <string name="camera_unavailable">No camera app found on this device.</string>
+    <string name="share_unavailable">No app available to share this photo.</string>
+    <string name="photo_capture_failed">Unable to prepare photo file.</string>
+    <string name="photo_load_failed">Unable to display the captured photo.</string>
 </resources>
